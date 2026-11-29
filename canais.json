@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 28/11/2026: O Povo e Folha do Leste (jogos de hoje 28/11, publicados em 28/11/2026)."
+    "Grade automática de 29/11/2026: O Povo e Folha do Leste (jogos de hoje 29/11, publicados em 29/11/2026); só cadastrados jogos em que as duas concordam."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,82 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-21 Palmeiras x Flamengo": [
-      "Globo",
-      "Premiere",
-      "ge tv"
-    ],
-    "2026-11-21 Atlético-MG x Boca Juniors": [
-      "SBT",
-      "ESPN",
-      "Disney+",
-      "Paramount+"
-    ],
-    "2026-11-21 Manchester City x Fulham": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-21 AFC Bournemouth x Nottingham Forest": [
-      "Disney+",
-      "YouTube ESPN Brasil"
-    ],
-    "2026-11-21 Chelsea x Leeds United": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-21 Newcastle United x Arsenal": [
-      "CazéTV",
-      "Disney+"
-    ],
-    "2026-11-21 Sevilla FC x Real Betis": [
-      "SportyNet"
-    ],
-    "2026-11-21 Borussia Monchengladbach x Borussia Dortmund": [
-      "SportyNet",
-      "Jovem Pan Esportes (YouTube)",
-      "OneFootball"
-    ],
-    "2026-11-21 Union Berlin x RB Leipzig": [
-      "CazéTV",
-      "OneFootball"
-    ],
-    "2026-11-21 Eintracht Frankfurt x Hoffenheim": [
-      "Goat",
-      "OneFootball"
-    ],
-    "2026-11-21 SV Elversberg x Freiburg": [
-      "Goat",
-      "OneFootball"
-    ],
-    "2026-11-21 Bayer Leverkusen x Paderborn": [
-      "Romário TV (YouTube)",
-      "OneFootball"
-    ],
-    "2026-11-21 Schalke 04 x VfB Stuttgart": [
-      "SporTV 2",
-      "SportyNet",
-      "OneFootball"
-    ],
-    "2026-11-21 Lázio x Lecce": [
-      "ESPN 3",
-      "Disney+"
-    ],
-    "2026-11-21 Parma x AS Roma": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-21 Napoli x Torino": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-11-21 Nice x Paris Saint-Germain": [
-      "CazéTV",
-      "Xsports"
-    ],
-    "2026-11-21 Lille x Lyon": [
-      "CazéTV",
-      "Xsports"
-    ],
     "2026-11-22 Hull City x Brighton & Hove Albion": [
       "ESPN",
       "Disney+"
@@ -394,6 +318,37 @@
     ],
     "2026-11-28 Vitória de Guimaraes x Estrela": [
       "Disney+"
+    ],
+    "2026-11-29 Coritiba x Flamengo": [
+      "Globo",
+      "Premiere"
+    ],
+    "2026-11-29 Vitória x Santos": [
+      "Globo",
+      "Premiere",
+      "ge tv"
+    ],
+    "2026-11-29 Corinthians x Grêmio": [
+      "Amazon Prime Video"
+    ],
+    "2026-11-29 Internacional x Red Bull Bragantino": [
+      "Premiere"
+    ],
+    "2026-11-29 Mirassol x Athletico-PR": [
+      "Premiere"
+    ],
+    "2026-11-29 Atlético-MG x Vasco da Gama": [
+      "SporTV",
+      "Premiere"
+    ],
+    "2026-11-29 Sassuolo x Napoli": [
+      "SportyNet"
+    ],
+    "2026-11-29 AS Roma x Monza": [
+      "SportyNet"
+    ],
+    "2026-11-29 Real Sociedad x Sevilla FC": [
+      "SportyNet"
     ]
   }
 }

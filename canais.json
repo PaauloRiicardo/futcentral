@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 29/11/2026: O Povo e Folha do Leste (jogos de hoje 29/11, publicados em 29/11/2026); só cadastrados jogos em que as duas concordam."
+    "Grade automática de 30/11/2026: Correio (correio24horas.com.br) e Mantos do Futebol (jogos de hoje 30/11, publicados em 29-30/11/2026); só cadastrados canais em que as duas concordam."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,54 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-22 Hull City x Brighton & Hove Albion": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-22 Sassuolo x Genoa": [
-      "Disney+",
-      "ESPN Brasil (YouTube)"
-    ],
-    "2026-11-22 Paris FC x Angers": [
-      "CazéTV",
-      "Xsports"
-    ],
-    "2026-11-22 Augsburg x Mainz": [
-      "Goat"
-    ],
-    "2026-11-22 Liverpool x Manchester United": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-22 Werder Bremen x Hamburg SV": [
-      "Goat",
-      "SportyNet",
-      "Xsports"
-    ],
-    "2026-11-22 AC Milan x Frosinone": [
-      "Disney+",
-      "SportyNet"
-    ],
-    "2026-11-22 Criciúma x Fortaleza": [
-      "RedeTV!",
-      "SportyNet",
-      "Disney+"
-    ],
-    "2026-11-22 Atalanta x Internazionale": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-22 Fluminense x Mirassol": [
-      "Record",
-      "CazéTV",
-      "Premiere"
-    ],
-    "2026-11-22 Atlético Goianiense x Vila Nova": [
-      "ESPN",
-      "Disney+",
-      "Goat",
-      "Xsports"
-    ],
     "2026-11-23 Monza x Fiorentina": [
       "SportyNet",
       "Disney+"
@@ -349,6 +301,20 @@
     ],
     "2026-11-29 Real Sociedad x Sevilla FC": [
       "SportyNet"
+    ],
+    "2026-11-30 Lecce x Atalanta": [
+      "ESPN Brasil (YouTube)",
+      "Disney+"
+    ],
+    "2026-11-30 Cagliari x AC Milan": [
+      "CazéTV",
+      "Disney+"
+    ],
+    "2026-11-30 Benfica x FC Famalicao": [
+      "ESPN"
+    ],
+    "2026-11-30 Casa Pia x Braga": [
+      "ESPN Brasil (YouTube)"
     ]
   }
 }

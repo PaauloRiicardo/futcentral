@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 30/11/2026: Correio (correio24horas.com.br) e Mantos do Futebol (jogos de hoje 30/11, publicados em 29-30/11/2026); só cadastrados canais em que as duas concordam."
+    "Grade automática de 01/12/2026: Mantos do Futebol, GCMais, aRede, Bolavip e Antenados na TV e Streaming (jogos de hoje 01/12, publicados em 30/11-01/12/2026); só cadastrados canais citados por pelo menos duas fontes."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,27 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-23 Monza x Fiorentina": [
-      "SportyNet",
-      "Disney+"
-    ],
-    "2026-11-23 Brentford x Everton": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-23 Levante x Elche": [
-      "CazéTV"
-    ],
-    "2026-11-23 Internacional x Vitória": [
-      "Premiere"
-    ],
-    "2026-11-23 Botafogo x São Paulo": [
-      "Amazon Prime Video"
-    ],
-    "2026-11-23 Santos x Grêmio": [
-      "SporTV",
-      "Premiere"
-    ],
     "2026-11-24 Bodo/Glimt x LASK Linz": [
       "Space",
       "HBO Max"
@@ -315,6 +294,22 @@
     ],
     "2026-11-30 Casa Pia x Braga": [
       "ESPN Brasil (YouTube)"
+    ],
+    "2026-12-01 VfB Stuttgart x Dynamo Dresden": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-01 Bayern Munich x Hertha Berlin": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-01 Conventry City x Ipswich Town": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-01 CD Extremadura x Real Betis": [
+      "ESPN 2",
+      "Disney+"
     ]
   }
 }

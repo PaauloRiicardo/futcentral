@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 01/12/2026: Mantos do Futebol, GCMais, aRede, Bolavip e Antenados na TV e Streaming (jogos de hoje 01/12, publicados em 30/11-01/12/2026); só cadastrados canais citados por pelo menos duas fontes."
+    "Grade automática de 02/12/2026: Lance, GCMais, Terra e Antenados na TV e Streaming (jogos de hoje 02/12, publicados em 01-02/12/2026); só cadastrados canais citados por pelo menos duas fontes (recorte regional da Globo conforme GCMais)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,44 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-24 Bodo/Glimt x LASK Linz": [
-      "Space",
-      "HBO Max"
-    ],
-    "2026-11-24 Galatasaray x Aston Villa": [
-      "TNT",
-      "HBO Max"
-    ],
-    "2026-11-24 Arsenal x Borussia Dortmund": [
-      "TNT Sports (YouTube)",
-      "HBO Max"
-    ],
-    "2026-11-24 Como x AEK Athens": [
-      "HBO Max"
-    ],
-    "2026-11-24 Feyenoord Rotterdam x FC Porto": [
-      "HBO Max"
-    ],
-    "2026-11-24 Manchester City x Napoli": [
-      "Space",
-      "HBO Max"
-    ],
-    "2026-11-24 RB Leipzig x Lens": [
-      "HBO Max"
-    ],
-    "2026-11-24 Real Madrid x PSV Eindhoven": [
-      "SBT",
-      "TNT",
-      "HBO Max"
-    ],
-    "2026-11-24 Slovan Bratislava x Real Betis": [
-      "HBO Max"
-    ],
-    "2026-11-24 Chapecoense x Palmeiras": [
-      "Record",
-      "CazéTV",
-      "Premiere"
-    ],
     "2026-11-25 Sabah FK x Barcelona": [
       "TNT",
       "HBO Max"
@@ -309,6 +271,63 @@
     ],
     "2026-12-01 CD Extremadura x Real Betis": [
       "ESPN 2",
+      "Disney+"
+    ],
+    "2026-12-02 Santos x Botafogo": [
+      "Globo",
+      "ge tv",
+      "Premiere"
+    ],
+    "2026-12-02 Cruzeiro x Internacional": [
+      "SporTV",
+      "Premiere"
+    ],
+    "2026-12-02 Athletico-PR x São Paulo": [
+      "Record",
+      "CazéTV",
+      "Premiere"
+    ],
+    "2026-12-02 Vasco da Gama x Vitória": [
+      "Amazon Prime Video"
+    ],
+    "2026-12-02 Grêmio x Mirassol": [
+      "Globo (RS)",
+      "Premiere"
+    ],
+    "2026-12-02 Bahia x Atlético-MG": [
+      "Globo (BA e MG)",
+      "Premiere"
+    ],
+    "2026-12-02 Remo x Corinthians": [
+      "Globo (cidade de SP)",
+      "Premiere"
+    ],
+    "2026-12-02 Manchester City x Leeds United": [
+      "CazéTV",
+      "Disney+"
+    ],
+    "2026-12-02 Liverpool x Sunderland": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-02 Brentford x Arsenal": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-02 Newcastle United x Manchester United": [
+      "ESPN 2",
+      "Disney+"
+    ],
+    "2026-12-02 AFC Bournemouth x Brighton & Hove Albion": [
+      "Disney+",
+      "YouTube (ESPN Brasil)"
+    ],
+    "2026-12-02 Bayer Leverkusen x RB Leipzig": [
+      "ESPN 2",
+      "Disney+"
+    ],
+    "2026-12-02 Eintracht Frankfurt x Borussia Dortmund": [
+      "ESPN 3",
       "Disney+"
     ]
   }

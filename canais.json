@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 02/12/2026: Lance, GCMais, Terra e Antenados na TV e Streaming (jogos de hoje 02/12, publicados em 01-02/12/2026); só cadastrados canais citados por pelo menos duas fontes (recorte regional da Globo conforme GCMais)."
+    "Grade automática de 03/12/2026: O Povo, CenárioMT, Correio e Antenados na TV e Streaming (jogos de hoje 03/12, publicados em 02-03/12/2026); só cadastrados canais citados por pelo menos duas fontes."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,41 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-25 Sabah FK x Barcelona": [
-      "TNT",
-      "HBO Max"
-    ],
-    "2026-11-25 Slavia Prague x Villareal": [
-      "Space",
-      "HBO Max"
-    ],
-    "2026-11-25 Atlético de Madrid x Viking FK": [
-      "HBO Max"
-    ],
-    "2026-11-25 Club Brugge x Liverpool": [
-      "HBO Max"
-    ],
-    "2026-11-25 Internazionale x VfB Stuttgart": [
-      "HBO Max"
-    ],
-    "2026-11-25 Lille x Bayern Munich": [
-      "Space",
-      "TNT Sports (YouTube)",
-      "HBO Max"
-    ],
-    "2026-11-25 Paris Saint-Germain x AS Roma": [
-      "TNT",
-      "HBO Max"
-    ],
-    "2026-11-25 Shakhtar Donetsk x Fenerbahçe": [
-      "HBO Max"
-    ],
-    "2026-11-25 Sporting CP x Manchester United": [
-      "HBO Max"
-    ],
-    "2026-11-25 Atlético-MG x Corinthians": [
-      "Premiere"
-    ],
     "2026-11-26 São Paulo x Remo": [
       "Premiere"
     ],
@@ -328,6 +293,18 @@
     ],
     "2026-12-02 Eintracht Frankfurt x Borussia Dortmund": [
       "ESPN 3",
+      "Disney+"
+    ],
+    "2026-12-03 Tottenham Hotspur x Fulham": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-03 Atlético Paso x Sevilla FC": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-03 Real Jaen CF x Valencia": [
+      "ESPN 4",
       "Disney+"
     ]
   }

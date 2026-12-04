@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 03/12/2026: O Povo, CenárioMT, Correio e Antenados na TV e Streaming (jogos de hoje 03/12, publicados em 02-03/12/2026); só cadastrados canais citados por pelo menos duas fontes."
+    "Grade automática de 04/12/2026: Antenados na TV e Streaming, Mantos do Futebol, aRede, Auvaro Maia e Tekimobile (jogos de hoje 04/12, publicados em 03-04/12/2026); só cadastrados canais citados por pelo menos duas fontes."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,13 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-26 São Paulo x Remo": [
-      "Premiere"
-    ],
-    "2026-11-26 Dinamo Zagreb x Bayer Leverkusen": [
-      "CazéTV",
-      "CNN Esportes (YouTube)"
-    ],
     "2026-11-27 Werder Bremen x Borussia Monchengladbach": [
       "CazéTV",
       "SportyNet",
@@ -306,6 +299,23 @@
     "2026-12-03 Real Jaen CF x Valencia": [
       "ESPN 4",
       "Disney+"
+    ],
+    "2026-12-04 Bayern Munich x Paderborn": [
+      "SporTV",
+      "OneFootball",
+      "Romário TV (YouTube)",
+      "Jovem Pan Esportes (YouTube)"
+    ],
+    "2026-12-04 Bolonha x AS Roma": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-04 Toulouse x Paris Saint-Germain": [
+      "CazéTV",
+      "XSports"
+    ],
+    "2026-12-04 Sporting CP x Maritimo": [
+      "ESPN 4"
     ]
   }
 }

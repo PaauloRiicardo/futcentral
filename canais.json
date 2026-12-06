@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 05/12/2026: O Povo e Mantos do Futebol (jogos de hoje 05/12, publicados em 05/12/2026) e Antenados na TV e Streaming (agenda de 05/12, publicada em 04/12/2026); só cadastrados canais citados por pelo menos duas fontes."
+    "Grade automática de 06/12/2026: O Povo, Mantos do Futebol, GCMais e Bolavip (jogos de hoje 06/12, publicados em 06/12/2026); só cadastrados canais citados por pelo menos duas fontes."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,81 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-28 Palmeiras x Estudiantes de La Plata": [
-      "Globo",
-      "ge tv",
-      "ESPN",
-      "Disney+",
-      "Paramount+"
-    ],
-    "2026-11-28 Botafogo x Bahia": [
-      "Premiere",
-      "SporTV"
-    ],
-    "2026-11-28 Fortaleza x Criciúma": [
-      "RedeTV!",
-      "ESPN",
-      "Disney+",
-      "SportyNet"
-    ],
-    "2026-11-28 Real Betis x Rayo Vallecano": [
-      "SportyNet"
-    ],
-    "2026-11-28 Frosinone x Parma": [
-      "ESPN 2",
-      "Disney+"
-    ],
-    "2026-11-28 Torino x Lázio": [
-      "ESPN 2",
-      "Disney+"
-    ],
-    "2026-11-28 Internazionale x Genoa": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-11-28 Leeds United x Conventry City": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-11-28 Ipswich Town x Aston Villa": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-11-28 Hamburg SV x Bayern Munich": [
-      "SportyNet",
-      "OneFootball"
-    ],
-    "2026-11-28 Colônia x SV Elversberg": [
-      "Goat",
-      "OneFootball"
-    ],
-    "2026-11-28 Mainz x Union Berlin": [
-      "OneFootball"
-    ],
-    "2026-11-28 Paderborn x Schalke 04": [
-      "OneFootball"
-    ],
-    "2026-11-28 VfB Stuttgart x Eintracht Frankfurt": [
-      "SportyNet",
-      "XSports",
-      "OneFootball"
-    ],
-    "2026-11-28 Paris Saint-Germain x Lorient": [
-      "CazéTV",
-      "XSports"
-    ],
-    "2026-11-28 Arouca x Rio Ave": [
-      "Disney+"
-    ],
-    "2026-11-28 Moreirense x Santa Clara": [
-      "Disney+"
-    ],
-    "2026-11-28 Académico de Viseu x Alverca": [
-      "Disney+"
-    ],
-    "2026-11-28 Vitória de Guimaraes x Estrela": [
-      "Disney+"
-    ],
     "2026-11-29 Coritiba x Flamengo": [
       "Globo",
       "Premiere"
@@ -364,6 +289,36 @@
     "2026-12-05 Braga x Arouca": [
       "Disney+",
       "ESPN Brasil (YouTube)"
+    ],
+    "2026-12-06 Grêmio x Palmeiras": [
+      "Globo",
+      "SporTV",
+      "Premiere",
+      "Amazon Prime Video",
+      "ge tv"
+    ],
+    "2026-12-06 Genoa x Torino": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-06 Everton x Fulham": [
+      "ESPN 2",
+      "Disney+"
+    ],
+    "2026-12-06 Tottenham Hotspur x Arsenal": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-06 Schalke 04 x Borussia Dortmund": [
+      "CazéTV",
+      "XSports",
+      "SportyNet",
+      "OneFootball"
+    ],
+    "2026-12-06 SV Elversberg x VfB Stuttgart": [
+      "Goat",
+      "SportyNet",
+      "OneFootball"
     ]
   }
 }

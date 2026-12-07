@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 06/12/2026: O Povo, Mantos do Futebol, GCMais e Bolavip (jogos de hoje 06/12, publicados em 06/12/2026); só cadastrados canais citados por pelo menos duas fontes."
+    "Grade automática de 07/12/2026: O Povo (jogos de hoje 07/12, publicado em 07/12/2026), Antenados na TV e Streaming (agenda de 07/12, publicada em 06/12/2026), Tekimobile (07/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,37 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-11-29 Coritiba x Flamengo": [
-      "Globo",
-      "Premiere"
-    ],
-    "2026-11-29 Vitória x Santos": [
-      "Globo",
-      "Premiere",
-      "ge tv"
-    ],
-    "2026-11-29 Corinthians x Grêmio": [
-      "Amazon Prime Video"
-    ],
-    "2026-11-29 Internacional x Red Bull Bragantino": [
-      "Premiere"
-    ],
-    "2026-11-29 Mirassol x Athletico-PR": [
-      "Premiere"
-    ],
-    "2026-11-29 Atlético-MG x Vasco da Gama": [
-      "SporTV",
-      "Premiere"
-    ],
-    "2026-11-29 Sassuolo x Napoli": [
-      "SportyNet"
-    ],
-    "2026-11-29 AS Roma x Monza": [
-      "SportyNet"
-    ],
-    "2026-11-29 Real Sociedad x Sevilla FC": [
-      "SportyNet"
-    ],
     "2026-11-30 Lecce x Atalanta": [
       "ESPN Brasil (YouTube)",
       "Disney+"
@@ -319,6 +288,17 @@
       "Goat",
       "SportyNet",
       "OneFootball"
+    ],
+    "2026-12-07 Venezia x Sassuolo": [
+      "ESPN Brasil (YouTube)",
+      "Disney+"
+    ],
+    "2026-12-07 Fiorentina x Cagliari": [
+      "SportyNet",
+      "Disney+"
+    ],
+    "2026-12-07 Alverca x Moreirense": [
+      "Disney+"
     ]
   }
 }

@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 08/12/2026: O Povo (jogos de hoje 08/12, publicado em 08/12/2026), GCMais (Champions no SBT 08/12, publicado em 08/12/2026), Bolavip (jogos de hoje 08/12, publicado em 08/12/2026)."
+    "Grade automática de 09/12/2026: O Povo (jogos de hoje 09/12, publicado em 09/12/2026), Bolavip (jogos de hoje 09/12, publicado em 09/12/2026), Correio (jogos de hoje 09/12, publicado em 09/12/2026), Antenados na TV e Streaming (Champions 8 e 9/12, publicado em 08/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,22 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-01 VfB Stuttgart x Dynamo Dresden": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-01 Bayern Munich x Hertha Berlin": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-01 Conventry City x Ipswich Town": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-01 CD Extremadura x Real Betis": [
-      "ESPN 2",
-      "Disney+"
-    ],
     "2026-12-02 Santos x Botafogo": [
       "Globo",
       "ge tv",
@@ -304,6 +288,23 @@
       "HBO Max"
     ],
     "2026-12-08 Manchester United x RB Leipzig": [
+      "Space",
+      "HBO Max"
+    ],
+    "2026-12-09 Real Betis x Como": [
+      "TNT",
+      "HBO Max"
+    ],
+    "2026-12-09 Slovan Bratislava x Shakhtar Donetsk": [
+      "Space",
+      "HBO Max"
+    ],
+    "2026-12-09 Liverpool x FC Porto": [
+      "TNT",
+      "YouTube (TNT Sports)",
+      "HBO Max"
+    ],
+    "2026-12-09 PSV Eindhoven x Atlético de Madrid": [
       "Space",
       "HBO Max"
     ]

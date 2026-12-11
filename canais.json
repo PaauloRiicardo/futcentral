@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 10/12/2026: Correio (jogos de hoje 10/12, publicado em 10/12/2026), Antenados na TV e Streaming (agenda de 10/12, publicado em 09/12/2026), O Povo (jogos de hoje 10/12, publicado em 10/12/2026), Bolavip (jogos de hoje 10/12, publicado em 09/12/2026)."
+    "Grade automática de 11/12/2026: Lance (jogos de hoje 11/12, publicado em 11/12/2026), O Povo (jogos de hoje 11/12, publicado em 11/12/2026), Bolavip (jogos de hoje 11/12, publicado em 11/12/2026), Antenados na TV e Streaming (agenda de 11/12, publicado em 10/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,18 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-03 Tottenham Hotspur x Fulham": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-03 Atlético Paso x Sevilla FC": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-03 Real Jaen CF x Valencia": [
-      "ESPN 4",
-      "Disney+"
-    ],
     "2026-12-04 Bayern Munich x Paderborn": [
       "SporTV",
       "OneFootball",
@@ -253,6 +241,21 @@
     ],
     "2026-12-10 Bayer Leverkusen x Besiktas": [
       "CNN Esportes"
+    ],
+    "2026-12-11 Hamburg SV x Schalke 04": [
+      "SporTV",
+      "SportyNet"
+    ],
+    "2026-12-11 Udinese x Frosinone": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-11 AJ Auxerre x Toulouse": [
+      "CazéTV",
+      "CNN Esportes"
+    ],
+    "2026-12-11 Académico de Viseu x Arouca": [
+      "Disney+"
     ]
   }
 }

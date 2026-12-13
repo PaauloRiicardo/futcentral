@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 12/12/2026: Lance (jogos de hoje 12/12, publicado em 12/12/2026), Mantos do Futebol (futebol hoje na TV 12/12, publicado em 12/12/2026), Antenados na TV e Streaming (agenda de 12/12, publicado em 11/12/2026)."
+    "Grade automática de 13/12/2026: O Povo (jogos hoje 13/12, publicado em 13/12/2026), Mantos do Futebol (futebol hoje na TV 13/12, publicado em 12–13/12/2026), Antenados na TV e Streaming (agenda de 13/12, publicado em 12/12/2026), Bolavip (jogos de hoje 13/12, publicado em 13/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,80 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-05 Chelsea x Liverpool": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-05 Racing Santander x Deportivo La Coruña": [
-      "SportyNet"
-    ],
-    "2026-12-05 Monza x Como": [
-      "ESPN 2",
-      "Disney+"
-    ],
-    "2026-12-05 Union Berlin x Hamburg SV": [
-      "OneFootball"
-    ],
-    "2026-12-05 Bayer Leverkusen x Borussia Monchengladbach": [
-      "SportyNet",
-      "XSports"
-    ],
-    "2026-12-05 RB Leipzig x Mainz": [
-      "Goat"
-    ],
-    "2026-12-05 Freiburg x Hoffenheim": [
-      "OneFootball"
-    ],
-    "2026-12-05 AFC Bournemouth x Hull City": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-05 Aston Villa x Crystal Palace": [
-      "Disney+",
-      "ESPN Brasil (YouTube)"
-    ],
-    "2026-12-05 Manchester United x Conventry City": [
-      "CazéTV",
-      "Disney+"
-    ],
-    "2026-12-05 C.D. Nacional x Benfica": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-05 Lille x AJ Auxerre": [
-      "CazéTV",
-      "XSports"
-    ],
-    "2026-12-05 Nottingham Forest x Brighton & Hove Albion": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-05 Villareal x Real Sociedad": [
-      "SportyNet"
-    ],
-    "2026-12-05 Eintracht Frankfurt x Werder Bremen": [
-      "CazéTV",
-      "SporTV"
-    ],
-    "2026-12-05 Santa Clara x FC Porto": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-05 Napoli x Lecce": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-05 Paris FC x Le Mans": [
-      "CazéTV",
-      "XSports"
-    ],
-    "2026-12-05 Strasbourg x Lorient": [
-      "CNN Esportes"
-    ],
-    "2026-12-05 Braga x Arouca": [
-      "Disney+",
-      "ESPN Brasil (YouTube)"
-    ],
     "2026-12-06 Grêmio x Palmeiras": [
       "Globo",
       "SporTV",
@@ -291,6 +217,86 @@
     ],
     "2026-12-12 Como x Bolonha": [
       "ESPN",
+      "Disney+"
+    ],
+    "2026-12-13 Lázio x AS Roma": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-13 Atlético de Madrid x Valencia": [
+      "SportyNet"
+    ],
+    "2026-12-13 Arsenal x AFC Bournemouth": [
+      "CazéTV",
+      "Disney+"
+    ],
+    "2026-12-13 Brighton & Hove Albion x Everton": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-13 Sunderland x Nottingham Forest": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-13 Internazionale x Torino": [
+      "SportyNet",
+      "Disney+"
+    ],
+    "2026-12-13 Lorient x Lille": [
+      "CazéTV",
+      "XSports"
+    ],
+    "2026-12-13 Mainz x Freiburg": [
+      "Goat"
+    ],
+    "2026-12-13 Deportivo La Coruña x Athletic Club": [
+      "CazéTV"
+    ],
+    "2026-12-13 Stade Rennais x AS Mônaco": [
+      "CazéTV"
+    ],
+    "2026-12-13 Conventry City x Aston Villa": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-13 Hoffenheim x Bayern Munich": [
+      "CazéTV",
+      "XSports",
+      "SportyNet"
+    ],
+    "2026-12-13 Parma x Fiorentina": [
+      "Disney+",
+      "ESPN Brasil (YouTube)"
+    ],
+    "2026-12-13 Real Sociedad x Getafe": [
+      "CazéTV"
+    ],
+    "2026-12-13 Vitória de Guimaraes x Alverca": [
+      "Disney+"
+    ],
+    "2026-12-13 Werder Bremen x Bayer Leverkusen": [
+      "CazéTV"
+    ],
+    "2026-12-13 Crystal Palace x Manchester United": [
+      "Disney+"
+    ],
+    "2026-12-13 Napoli x AC Milan": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-13 Lyon x Marseille": [
+      "CazéTV",
+      "XSports"
+    ],
+    "2026-12-13 Real Madrid x Osasuna": [
+      "CazéTV"
+    ],
+    "2026-12-13 FC Porto x Estrela": [
+      "Disney+",
+      "ESPN Brasil (YouTube)"
+    ],
+    "2026-12-13 Estados Unidos x Jamaica": [
+      "ESPN 3",
       "Disney+"
     ]
   }

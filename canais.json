@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 13/12/2026: O Povo (jogos hoje 13/12, publicado em 13/12/2026), Mantos do Futebol (futebol hoje na TV 13/12, publicado em 12–13/12/2026), Antenados na TV e Streaming (agenda de 13/12, publicado em 12/12/2026), Bolavip (jogos de hoje 13/12, publicado em 13/12/2026)."
+    "Grade automática de 14/12/2026: Bolavip (jogos de hoje 14/12, publicado em 14/12/2026), Mantos do Futebol (futebol hoje na TV 14/12, publicado em 13–14/12/2026), Antenados na TV e Streaming (agenda de 14/12, publicado em 13/12/2026), A Folha Hoje (jogos de hoje 14/12, publicado em 14/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,36 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-06 Grêmio x Palmeiras": [
-      "Globo",
-      "SporTV",
-      "Premiere",
-      "Amazon Prime Video",
-      "ge tv"
-    ],
-    "2026-12-06 Genoa x Torino": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-06 Everton x Fulham": [
-      "ESPN 2",
-      "Disney+"
-    ],
-    "2026-12-06 Tottenham Hotspur x Arsenal": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-06 Schalke 04 x Borussia Dortmund": [
-      "CazéTV",
-      "XSports",
-      "SportyNet",
-      "OneFootball"
-    ],
-    "2026-12-06 SV Elversberg x VfB Stuttgart": [
-      "Goat",
-      "SportyNet",
-      "OneFootball"
-    ],
     "2026-12-07 Venezia x Sassuolo": [
       "ESPN Brasil (YouTube)",
       "Disney+"
@@ -297,6 +267,22 @@
     ],
     "2026-12-13 Estados Unidos x Jamaica": [
       "ESPN 3",
+      "Disney+"
+    ],
+    "2026-12-14 Atalanta x Genoa": [
+      "SportyNet",
+      "Disney+"
+    ],
+    "2026-12-14 Juventus x Monza": [
+      "CazéTV",
+      "Disney+"
+    ],
+    "2026-12-14 Hull City x Tottenham Hotspur": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-14 Benfica x Braga": [
+      "ESPN 4",
       "Disney+"
     ]
   }

@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 14/12/2026: Bolavip (jogos de hoje 14/12, publicado em 14/12/2026), Mantos do Futebol (futebol hoje na TV 14/12, publicado em 13–14/12/2026), Antenados na TV e Streaming (agenda de 14/12, publicado em 13/12/2026), A Folha Hoje (jogos de hoje 14/12, publicado em 14/12/2026)."
+    "Grade automática de 15/12/2026: O Povo (15/12/2026), Mantos do Futebol (14/12/2026), Antenados na TV e Streaming (14/12/2026), Bolavip (15/12/2026), A Folha Hoje (15/12/2026), Gazeta Esportiva (14/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,17 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-07 Venezia x Sassuolo": [
-      "ESPN Brasil (YouTube)",
-      "Disney+"
-    ],
-    "2026-12-07 Fiorentina x Cagliari": [
-      "SportyNet",
-      "Disney+"
-    ],
-    "2026-12-07 Alverca x Moreirense": [
-      "Disney+"
-    ],
     "2026-12-08 Viking FK x Feyenoord Rotterdam": [
       "Space",
       "HBO Max"
@@ -283,6 +272,18 @@
     ],
     "2026-12-14 Benfica x Braga": [
       "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-15 Zamora CF x Real Betis": [
+      "ESPN 2",
+      "Disney+"
+    ],
+    "2026-12-15 Manchester City x Bradford City": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-15 Real Zaragoza x Barcelona": [
+      "ESPN",
       "Disney+"
     ]
   }

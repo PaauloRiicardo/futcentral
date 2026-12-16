@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 15/12/2026: O Povo (15/12/2026), Mantos do Futebol (14/12/2026), Antenados na TV e Streaming (14/12/2026), Bolavip (15/12/2026), A Folha Hoje (15/12/2026), Gazeta Esportiva (14/12/2026)."
+    "Grade automática de 16/12/2026: O Povo (16/12/2026), Imprensa 24h (16/12/2026), Lance (16/12/2026), Auvaro Maia (16/12/2026), Antenados na TV e Streaming (15/12/2026), Gazeta Esportiva (15/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,27 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-08 Viking FK x Feyenoord Rotterdam": [
-      "Space",
-      "HBO Max"
-    ],
-    "2026-12-08 Villareal x Sabah FK": [
-      "TNT",
-      "HBO Max"
-    ],
-    "2026-12-08 Aston Villa x Paris Saint-Germain": [
-      "TNT Sports (YouTube)",
-      "HBO Max"
-    ],
-    "2026-12-08 Barcelona x Manchester City": [
-      "SBT",
-      "TNT",
-      "HBO Max"
-    ],
-    "2026-12-08 Manchester United x RB Leipzig": [
-      "Space",
-      "HBO Max"
-    ],
     "2026-12-09 Real Betis x Como": [
       "TNT",
       "HBO Max"
@@ -284,6 +263,14 @@
     ],
     "2026-12-15 Real Zaragoza x Barcelona": [
       "ESPN",
+      "Disney+"
+    ],
+    "2026-12-16 Liverpool x AFC Bournemouth": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-16 Arosa x Atlético de Madrid": [
+      "ESPN 4",
       "Disney+"
     ]
   }

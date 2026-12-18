@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 17/12/2026: O Povo (17/12/2026), Hora Brasil (17/12/2026), Auvaro Maia (17/12/2026), A Folha Hoje (17/12/2026), Antenados na TV e Streaming (16/12/2026)."
+    "Grade automática de 18/12/2026: Lance (18/12/2026), Bolavip (18/12/2026), A Folha Hoje (18/12/2026), Mantos do Futebol (17/12/2026), Antenados na TV e Streaming (17/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,9 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-10 Bayer Leverkusen x Besiktas": [
-      "CNN Esportes"
-    ],
     "2026-12-11 Hamburg SV x Schalke 04": [
       "SporTV",
       "SportyNet"
@@ -258,6 +255,20 @@
     ],
     "2026-12-17 Fleetwood Town x Everton": [
       "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-18 Frosinone x Lázio": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-18 Bayern Munich x Werder Bremen": [
+      "CazéTV",
+      "SporTV",
+      "XSports",
+      "Goat"
+    ],
+    "2026-12-18 Lecce x Internazionale": [
+      "ESPN",
       "Disney+"
     ]
   }

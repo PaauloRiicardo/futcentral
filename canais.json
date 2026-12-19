@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 18/12/2026: Lance (18/12/2026), Bolavip (18/12/2026), A Folha Hoje (18/12/2026), Mantos do Futebol (17/12/2026), Antenados na TV e Streaming (17/12/2026)."
+    "Grade automática de 19/12/2026: Bolavip (19/12/2026), A Folha Hoje (19/12/2026), Antenados na TV e Streaming (18/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,21 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-11 Hamburg SV x Schalke 04": [
-      "SporTV",
-      "SportyNet"
-    ],
-    "2026-12-11 Udinese x Frosinone": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-11 AJ Auxerre x Toulouse": [
-      "CazéTV",
-      "CNN Esportes"
-    ],
-    "2026-12-11 Académico de Viseu x Arouca": [
-      "Disney+"
-    ],
     "2026-12-12 Borussia Dortmund x Augsburg": [
       "SportyNet",
       "XSports",
@@ -268,6 +253,55 @@
       "Goat"
     ],
     "2026-12-18 Lecce x Internazionale": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-19 Brentford x Newcastle United": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-19 Bayer Leverkusen x Eintracht Frankfurt": [
+      "SporTV",
+      "SportyNet"
+    ],
+    "2026-12-19 Augsburg x Paderborn": [
+      "OneFootball"
+    ],
+    "2026-12-19 Mainz x Colônia": [
+      "OneFootball"
+    ],
+    "2026-12-19 SV Elversberg x Hamburg SV": [
+      "Goat"
+    ],
+    "2026-12-19 AFC Bournemouth x Conventry City": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-19 Leeds United x Fulham": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-19 Manchester City x Hull City": [
+      "CazéTV",
+      "Disney+"
+    ],
+    "2026-12-19 AC Milan x Como": [
+      "CazéTV",
+      "Disney+"
+    ],
+    "2026-12-19 Liverpool x Tottenham Hotspur": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-19 Osasuna x Villareal": [
+      "SportyNet"
+    ],
+    "2026-12-19 RB Leipzig x Borussia Dortmund": [
+      "XSports",
+      "SportyNet",
+      "Romário TV"
+    ],
+    "2026-12-19 AS Roma x Juventus": [
       "ESPN",
       "Disney+"
     ]

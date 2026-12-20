@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 19/12/2026: Bolavip (19/12/2026), A Folha Hoje (19/12/2026), Antenados na TV e Streaming (18/12/2026)."
+    "Grade automática de 20/12/2026: Lance (20/12/2026), Bolavip (20/12/2026), A Folha Hoje (20/12/2026), O Povo (20/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,59 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-12 Borussia Dortmund x Augsburg": [
-      "SportyNet",
-      "XSports",
-      "OneFootball"
-    ],
-    "2026-12-12 Colônia x RB Leipzig": [
-      "Romário TV",
-      "OneFootball"
-    ],
-    "2026-12-12 VfB Stuttgart x Union Berlin": [
-      "Goat",
-      "OneFootball"
-    ],
-    "2026-12-12 Paderborn x SV Elversberg": [
-      "Goat",
-      "OneFootball"
-    ],
-    "2026-12-12 Borussia Monchengladbach x Eintracht Frankfurt": [
-      "Jovem Pan Esportes",
-      "OneFootball"
-    ],
-    "2026-12-12 Gil Vicente x Sporting CP": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-12 Fulham x Brentford": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-12 Ipswich Town x Newcastle United": [
-      "Disney+",
-      "ESPN Brasil (YouTube)"
-    ],
-    "2026-12-12 Liverpool x Leeds United": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-12 Manchester City x Chelsea": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-12 Cagliari x Venezia": [
-      "ESPN 2",
-      "Disney+"
-    ],
-    "2026-12-12 Lecce x Sassuolo": [
-      "ESPN 4",
-      "Disney+"
-    ],
-    "2026-12-12 Como x Bolonha": [
-      "ESPN",
-      "Disney+"
-    ],
     "2026-12-13 Lázio x AS Roma": [
       "ESPN",
       "Disney+"
@@ -302,6 +249,51 @@
       "Romário TV"
     ],
     "2026-12-19 AS Roma x Juventus": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-20 Fiorentina x Bolonha": [
+      "SportyNet",
+      "Disney+"
+    ],
+    "2026-12-20 Brighton & Hove Albion x Ipswich Town": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-20 Nottingham Forest x Everton": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-20 Sunderland x Crystal Palace": [
+      "Disney+",
+      "ESPN Brasil (YouTube)"
+    ],
+    "2026-12-20 Freiburg x VfB Stuttgart": [
+      "SportyNet",
+      "Jovem Pan Esportes",
+      "OneFootball"
+    ],
+    "2026-12-20 Arsenal x Manchester United": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-20 Union Berlin x Hoffenheim": [
+      "Goat",
+      "OneFootball"
+    ],
+    "2026-12-20 Genoa x Udinese": [
+      "ESPN",
+      "Disney+"
+    ],
+    "2026-12-20 Schalke 04 x Borussia Monchengladbach": [
+      "CazéTV",
+      "OneFootball"
+    ],
+    "2026-12-20 Atalanta x Napoli": [
+      "SportyNet",
+      "Disney+"
+    ],
+    "2026-12-20 Santa Clara x Vitória de Guimaraes": [
       "ESPN",
       "Disney+"
     ]

@@ -12,7 +12,7 @@
     "Grade do dia: oficinadanet.com.br (Jogos de hoje 28/10). Direitos: Trivela, TechTudo, UEFA, Wikipédia (Direitos de transmissão futebolística no Brasil).",
     "Amistosos do Brasil em 14/11 e 17/11/2026: Imirante (09/11/2026) — Globo, SporTV e ge tv nos dois jogos.",
     "Liga das Nações 2026/27: direitos divididos entre SporTV (Globo) e ESPN/Disney+, escala definida jogo a jogo (Imirante 24/09/2026, SBT News e Portal de Prefeitura 01/10/2026). Cadastre o canal exato em 'jogos' quando a grade do dia sair.",
-    "Grade automática de 21/12/2026: O Povo (21/12/2026), Portal Alta Definição (21/12/2026), Antenados na TV e Streaming (20/12/2026), Lance (21/12/2026), Gazeta Esportiva (20/12/2026), Trivela (20/12/2026)."
+    "Grade automática de 22/12/2026: O Povo (22/12/2026), Bolavip (22/12/2026), Vitória News (22/12/2026), A Folha Hoje (22/12/2026)."
   ],
   "campeonatos": {
     "Brasileirão Série A": [
@@ -69,22 +69,6 @@
     "Amistosos de Seleções": []
   },
   "jogos": {
-    "2026-12-14 Atalanta x Genoa": [
-      "SportyNet",
-      "Disney+"
-    ],
-    "2026-12-14 Juventus x Monza": [
-      "CazéTV",
-      "Disney+"
-    ],
-    "2026-12-14 Hull City x Tottenham Hotspur": [
-      "ESPN",
-      "Disney+"
-    ],
-    "2026-12-14 Benfica x Braga": [
-      "ESPN 4",
-      "Disney+"
-    ],
     "2026-12-15 Zamora CF x Real Betis": [
       "ESPN 2",
       "Disney+"
@@ -230,6 +214,14 @@
     ],
     "2026-12-21 FC Famalicao x FC Porto": [
       "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-22 Braga x Académico de Viseu": [
+      "ESPN 4",
+      "Disney+"
+    ],
+    "2026-12-22 Sporting CP x Estoril": [
+      "ESPN",
       "Disney+"
     ]
   }
